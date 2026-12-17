@@ -17,6 +17,8 @@ My research focuses on efficient Vision-Language Models (VLMs), particularly inf
 
 ## :fire: News
 
+- *2026.12*: :tada::tada: We release the paper ProgStyle! [[ArXiv]](https://arxiv.org/abs/2612.10546) [[Code]](https://github.com/Chernobyllight/ProgStyle)
+
 - *2026.06*: :tada::tada: I joined SenseTime Research as an Algorithm Researcher, focusing on inference, compression, and training optimization for VLMs.
 
 - *2026.04*: :tada::tada: One paper ([SFLAM](https://arxiv.org/pdf/2504.09114?)) was accepted by TMC 2026.
